@@ -37,6 +37,14 @@ src/
 
 Les montants sont stockés en centimes (entiers). Les statistiques sont calculées par des requêtes SQL à chaque affichage.
 
+##Diagramme de cas d'utilisation 
+<img width="838" height="652" alt="cas_utilisation drawio" src="https://github.com/user-attachments/assets/af36e181-3b28-40ce-825f-e92dde31fab0" />
+
+##Diagramme de classes
+<img width="972" height="680" alt="diagramme_classes drawio" src="https://github.com/user-attachments/assets/d0480605-21f4-48a9-81a4-8dbc4de87ce8" />
+
+
+
 ## À ajouter pour le rendu
 [▶ Voir la vidéo de démonstration](Video/Video.mp4)
 

@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "SmartBudget",
+    "slug": "smartbudget",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "android": {
+      "package": "com.smartbudget.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.smartbudget.app"
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font",
+      "expo-sqlite"
+    ]
+  }
+}

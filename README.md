@@ -40,8 +40,11 @@ Les montants sont stockés en centimes (entiers). Les statistiques sont calculé
 ##Diagramme de cas d'utilisation 
 <img width="838" height="652" alt="cas_utilisation drawio" src="https://github.com/user-attachments/assets/af36e181-3b28-40ce-825f-e92dde31fab0" />
 
+
+
 ##Diagramme de classes
-<img width="972" height="680" alt="diagramme_classes drawio" src="https://github.com/user-attachments/assets/d0480605-21f4-48a9-81a4-8dbc4de87ce8" />
+<img width="722" height="462" alt="diagramme_classes drawio(1)" src="https://github.com/user-attachments/assets/5a764fa1-3c20-4b7c-b1ec-6ce2561281ea" />
+
 
 
 
